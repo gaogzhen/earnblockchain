@@ -1,0 +1,21 @@
+# Bytecode
+*.hex
+*.solc
+*.bin
+
+# Logs and databases
+*.log
+*.db
+*.sqlite
+.states/
+
+# Build output
+build/
+artifacts/
+cache/
+
+# Dependencies
+node_modules/
+lib/
+.deps/
+
